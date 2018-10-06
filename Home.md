@@ -5,5 +5,4 @@ Learning Web Development with Django based on the [tutorial](http://www.mariname
 
 **Version**
 
-Python : 3.6.4
-Django : 2.1.1
+Python 3.6.4, Django 2.1.1
